@@ -1,0 +1,3 @@
+graft oms_wms
+global-exclude *.py[cod]
+global-exclude __pycache__
